@@ -9,18 +9,18 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "https://placehold.co/192x192/E8C77E/0C0A09?text=G",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "https://placehold.co/512x512/E8C77E/0C0A09?text=G",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }
   ],
-  "categories": ["lifestyle", "health", "beauty"],
+  "categories": ["lifestyle", "health"],
   "lang": "en-PH"
 }
